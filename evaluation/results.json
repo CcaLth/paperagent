@@ -1,0 +1,278 @@
+{
+  "summary": {
+    "scope": "固定公开论文语料上的离线相关性测试，P@R 使用每题已知相关论文数量作为 k",
+    "cases": 7,
+    "domainAccuracy": 1.0,
+    "baselinePrecision": 1.0,
+    "agentPrecision": 1.0,
+    "baselineRecall": 1.0,
+    "agentRecall": 1.0,
+    "negativeErrors": 0,
+    "baselineMeanSeconds": 0.0002,
+    "agentMeanSeconds": 0.0059,
+    "modelCalls": 0,
+    "pdfs": 9
+  },
+  "cases": [
+    {
+      "query": "retrieval augmented generation question answering",
+      "expectedDomain": "rag",
+      "actualDomain": "rag",
+      "baseline": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "hit": true
+      },
+      "agent": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "hit": true
+      },
+      "forbiddenFound": false,
+      "baselineSeconds": 0.0007,
+      "agentSeconds": 0.0085,
+      "searchRounds": 1,
+      "calls": 0,
+      "topIds": [
+        "2005.11401",
+        "2310.11511"
+      ]
+    },
+    {
+      "query": "LLM AI agent reasoning acting tools",
+      "expectedDomain": "llm",
+      "actualDomain": "llm",
+      "baseline": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "hit": true
+      },
+      "agent": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "hit": true
+      },
+      "forbiddenFound": false,
+      "baselineSeconds": 0.0001,
+      "agentSeconds": 0.0058,
+      "searchRounds": 1,
+      "calls": 0,
+      "topIds": [
+        "2308.08155",
+        "2210.03629"
+      ]
+    },
+    {
+      "query": "computer vision image recognition transformer",
+      "expectedDomain": "vision",
+      "actualDomain": "vision",
+      "baseline": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "hit": true
+      },
+      "agent": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "hit": true
+      },
+      "forbiddenFound": false,
+      "baselineSeconds": 0.0001,
+      "agentSeconds": 0.0056,
+      "searchRounds": 1,
+      "calls": 0,
+      "topIds": [
+        "2010.11929"
+      ]
+    },
+    {
+      "query": "STM32 microcontroller embedded sensor firmware",
+      "expectedDomain": "embedded",
+      "actualDomain": "embedded",
+      "baseline": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "hit": true
+      },
+      "agent": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "hit": true
+      },
+      "forbiddenFound": false,
+      "baselineSeconds": 0.0001,
+      "agentSeconds": 0.0063,
+      "searchRounds": 1,
+      "calls": 0,
+      "topIds": [
+        "2509.10029"
+      ]
+    },
+    {
+      "query": "ESP32-CAM embedded video streaming frame rate",
+      "expectedDomain": "embedded",
+      "actualDomain": "embedded",
+      "baseline": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "hit": true
+      },
+      "agent": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "hit": true
+      },
+      "forbiddenFound": false,
+      "baselineSeconds": 0.0001,
+      "agentSeconds": 0.005,
+      "searchRounds": 1,
+      "calls": 0,
+      "topIds": [
+        "2505.24081"
+      ]
+    },
+    {
+      "query": "model predictive control quadrotor tracking",
+      "expectedDomain": "control",
+      "actualDomain": "control",
+      "baseline": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "hit": true
+      },
+      "agent": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "hit": true
+      },
+      "forbiddenFound": false,
+      "baselineSeconds": 0.0001,
+      "agentSeconds": 0.0051,
+      "searchRounds": 1,
+      "calls": 0,
+      "topIds": [
+        "1807.05290",
+        "2109.12886"
+      ]
+    },
+    {
+      "query": "power electronics DC-DC buck converter simulation",
+      "expectedDomain": "electronics",
+      "actualDomain": "electronics",
+      "baseline": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "hit": true
+      },
+      "agent": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "hit": true
+      },
+      "forbiddenFound": false,
+      "baselineSeconds": 0.0001,
+      "agentSeconds": 0.0048,
+      "searchRounds": 1,
+      "calls": 0,
+      "topIds": [
+        "1707.01947"
+      ]
+    }
+  ],
+  "extraction": [
+    {
+      "id": "2005.11401",
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "pages": 19,
+      "claims": 4,
+      "exactPageClaims": 4,
+      "sections": 6,
+      "coveredSections": 6,
+      "seconds": 1.575
+    },
+    {
+      "id": "2310.11511",
+      "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+      "pages": 30,
+      "claims": 4,
+      "exactPageClaims": 4,
+      "sections": 6,
+      "coveredSections": 6,
+      "seconds": 20.632
+    },
+    {
+      "id": "2210.03629",
+      "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+      "pages": 33,
+      "claims": 4,
+      "exactPageClaims": 4,
+      "sections": 6,
+      "coveredSections": 5,
+      "seconds": 2.971
+    },
+    {
+      "id": "2010.11929",
+      "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+      "pages": 22,
+      "claims": 4,
+      "exactPageClaims": 4,
+      "sections": 6,
+      "coveredSections": 5,
+      "seconds": 3.291
+    },
+    {
+      "id": "2509.10029",
+      "title": "Ruggedized Ultrasound Sensing in Harsh Conditions: eRTIS in the wild",
+      "pages": 10,
+      "claims": 3,
+      "exactPageClaims": 3,
+      "sections": 6,
+      "coveredSections": 4,
+      "seconds": 3.456
+    },
+    {
+      "id": "2505.24081",
+      "title": "A Benchmark Reference for ESP32-CAM Module",
+      "pages": 4,
+      "claims": 2,
+      "exactPageClaims": 2,
+      "sections": 6,
+      "coveredSections": 4,
+      "seconds": 3.289
+    },
+    {
+      "id": "1807.05290",
+      "title": "Adaptive Model Predictive Control for High-Accuracy Trajectory Tracking in Changing Conditions",
+      "pages": 7,
+      "claims": 3,
+      "exactPageClaims": 3,
+      "sections": 6,
+      "coveredSections": 5,
+      "seconds": 1.255
+    },
+    {
+      "id": "2109.12886",
+      "title": "Nonlinear MPC for Quadrotor Fault-Tolerant Control",
+      "pages": 9,
+      "claims": 3,
+      "exactPageClaims": 3,
+      "sections": 6,
+      "coveredSections": 5,
+      "seconds": 0.936
+    },
+    {
+      "id": "1707.01947",
+      "title": "Efficient simulation of DC-DC switch-mode power converters by multirate partial differential equations",
+      "pages": 11,
+      "claims": 3,
+      "exactPageClaims": 3,
+      "sections": 6,
+      "coveredSections": 3,
+      "seconds": 2.307
+    }
+  ],
+  "limitations": [
+    "固定语料仅验证路由与相关性回归，不代表线上搜索质量。",
+    "本次未调用外部付费模型，语义引用准确率、实际 Token 成本需用独立标注集进行模型模式评测。"
+  ]
+}

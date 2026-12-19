@@ -1,0 +1,25 @@
+{
+  "notes": "Small curated relevance fixture based on public papers; abstracts are short paraphrases. Metadata ranking is offline and the semantic model metrics require a configured provider and independent annotations.",
+  "papers": [
+    {"id":"2005.11401","title":"Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks","year":2020,"abstract":"Combines neural retrieval of Wikipedia passages and sequence generation for knowledge-intensive question answering.","url":"https://arxiv.org/abs/2005.11401"},
+    {"id":"2310.11511","title":"Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection","year":2023,"abstract":"Uses retrieval on demand, generation and self-reflection tokens to improve evidence-grounded answers.","url":"https://arxiv.org/abs/2310.11511"},
+    {"id":"2210.03629","title":"ReAct: Synergizing Reasoning and Acting in Language Models","year":2022,"abstract":"Interleaves language model reasoning and actions in an interactive environment, including question answering and decision making.","url":"https://arxiv.org/abs/2210.03629"},
+    {"id":"2308.08155","title":"AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation","year":2023,"abstract":"A framework for multi-agent conversation and agents using tools to complete tasks.","url":"https://arxiv.org/abs/2308.08155"},
+    {"id":"2010.11929","title":"An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale","year":2020,"abstract":"Applies a vision transformer to image patches for image classification with pretraining and benchmark evaluation.","url":"https://arxiv.org/abs/2010.11929"},
+    {"id":"2509.10029","title":"Ruggedized Ultrasound Sensing in Harsh Conditions: eRTIS in the wild","year":2025,"abstract":"Embedded sensing platform using an STM32 microcontroller for acquisition and firmware communication with a GPU processing module.","url":"https://arxiv.org/abs/2509.10029","evidencePage":6},
+    {"id":"2505.24081","title":"A Benchmark Reference for ESP32-CAM Module","year":2025,"abstract":"Measures video streaming performance, temperature and frame rate of an embedded ESP32-CAM camera module at different voltages.","url":"https://arxiv.org/abs/2505.24081"},
+    {"id":"1807.05290","title":"Adaptive Model Predictive Control for High-Accuracy Trajectory Tracking in Changing Conditions","year":2018,"abstract":"Combines MPC and adaptive control with quadrotor tracking experiments under changing disturbances.","url":"https://arxiv.org/abs/1807.05290"},
+    {"id":"2109.12886","title":"Nonlinear MPC for Quadrotor Fault-Tolerant Control","year":2021,"abstract":"Nonlinear model predictive control for a quadrotor with complete rotor failure, evaluated in simulated and real flights.","url":"https://arxiv.org/abs/2109.12886"},
+    {"id":"1707.01947","title":"Efficient simulation of DC-DC switch-mode power converters by multirate partial differential equations","year":2017,"abstract":"Investigates power electronics simulation of a DC-DC buck converter, PWM basis functions and numerical efficiency.","url":"https://arxiv.org/abs/1707.01947"},
+    {"id":"1406.3562","title":"The mechanism of high-resolution STM/AFM imaging with functionalized tips","year":2014,"abstract":"Scanning tunnelling microscopy and atomic force microscopy simulation with functionalized imaging tips.","url":"https://arxiv.org/abs/1406.3562","distractor":true}
+  ],
+  "cases": [
+    {"domain":"rag","query":"retrieval augmented generation question answering","relevant":["2005.11401","2310.11511"]},
+    {"domain":"llm","query":"LLM AI agent reasoning acting tools","relevant":["2210.03629","2308.08155"]},
+    {"domain":"vision","query":"computer vision image recognition transformer","relevant":["2010.11929"]},
+    {"domain":"embedded","query":"STM32 microcontroller embedded sensor firmware","relevant":["2509.10029"],"forbidden":["1406.3562"]},
+    {"domain":"embedded","query":"ESP32-CAM embedded video streaming frame rate","relevant":["2505.24081"],"forbidden":["1406.3562"]},
+    {"domain":"control","query":"model predictive control quadrotor tracking","relevant":["1807.05290","2109.12886"]},
+    {"domain":"electronics","query":"power electronics DC-DC buck converter simulation","relevant":["1707.01947"]}
+  ]
+}
